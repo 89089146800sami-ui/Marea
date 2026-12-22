@@ -38,6 +38,10 @@
   <br><sub>Пример рабочего стола с Marea</sub>
 </p>
 
+### Marea в работе
+
+https://github.com/user-attachments/assets/e835ab3c-0ee5-4f8c-b193-1964fe592e24
+
 ## Сочетания клавиш
 
 | По умолчанию | Действие |
