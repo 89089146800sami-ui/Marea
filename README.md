@@ -13,6 +13,11 @@
 
 </div>
 
+<p align="center">
+  <a href="images/desktop.webp"><img src="images/desktop.webp" width="100%" alt="Рабочий стол Marea с часами, датой, музыкальным плеером и доком"></a>
+  <br><sub>Пример рабочего стола с Marea</sub>
+</p>
+
 ## Установка
 
 1. Скачайте [**Marea-Windows-x64.zip**](https://github.com/89089146800sami-ui/Marea/releases/latest/download/Marea-Windows-x64.zip) и распакуйте архив в постоянную папку.
