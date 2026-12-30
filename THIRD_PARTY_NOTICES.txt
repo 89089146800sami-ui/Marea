@@ -1,0 +1,26 @@
+Marea — GPL-3.0-only
+Modification date: 2026-12-31
+Marea modifications and brand: iTransact Ltd / Marea contributors.
+
+This program includes and modifies Smooth 0.7.1.
+Copyright: Smooth contributors (upstream project).
+Upstream: https://github.com/fursonek/smooth
+Upstream license: GNU General Public License, version 3 only.
+The unchanged upstream license is in shell/LICENSE in the source tree;
+LICENSE in the distributed package contains the GNU GPL version 3 text.
+The upstream README, CHANGELOG, contribution guide, and design documentation
+are retained under shell/docs/upstream in the source for provenance.
+
+The motion, shapes, and compose helper crates retain the original MIT OR
+Apache-2.0 license options. Their original license texts and copyright
+notices are in their respective source folders, and the identical copies
+are included as LICENSE-MIT and LICENSE-APACHE in the binary distribution.
+Weather data: Open-Meteo (https://open-meteo.com), CC BY 4.0.
+Marea is independent and not endorsed by Microsoft; Windows is a Microsoft trademark.
+
+Marea is free software distributed under GNU GPL version 3 only.
+You may use, modify and redistribute it under the terms of that license.
+The program comes without warranty, to the extent permitted by law.
+For corresponding source of a distribution, obtain the matching source archive
+from the Marea release provider. Full license: https://www.gnu.org/licenses/gpl-3.0.html
+Project: https://github.com/89089146800sami-ui/Marea
