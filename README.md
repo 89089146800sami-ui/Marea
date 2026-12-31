@@ -7,7 +7,7 @@
 **Видеообои, панель задач и виджеты для рабочего стола Windows**
 
 [![Скачать Marea для Windows x64](https://img.shields.io/badge/Скачать_для_Windows_x64-79E3CC?style=for-the-badge&labelColor=14242D)](https://github.com/89089146800sami-ui/Marea/releases/latest)
-[![Версия](https://img.shields.io/badge/Версия-0.13.0--alpha.15-79E3CC?style=for-the-badge&labelColor=14242D)](https://github.com/89089146800sami-ui/Marea/releases/latest)
+[![Версия](https://img.shields.io/github/v/release/89089146800sami-ui/Marea?style=for-the-badge&label=Версия&color=79E3CC&labelColor=14242D)](https://github.com/89089146800sami-ui/Marea/releases/latest)
 
 [Установка](#установка) · [Сочетания клавиш](#сочетания-клавиш) · [Обновления](#обновления) · [Сообщить об ошибке](https://github.com/89089146800sami-ui/Marea/issues/new)
 
